@@ -36,7 +36,7 @@ The ginkgo build is **unofficial**. I only describe a feature as working after I
 
 ## Built on other people's work
 
-MistOS · LineageOS · TheMuppets · [Lunaris Dolby integration by skenakun](https://github.com/skenakun/android_hardware_dolby)
+MistOS · LineageOS · TheMuppets · Lunaris Dolby, integrated from [skenakun’s fork](https://github.com/skenakun/android_hardware_dolby) → [Sanjis-Android-Playground](https://github.com/Sanjis-Android-Playground/android_hardware_dolby) → [Meow-prjkt upstream](https://github.com/Meow-prjkt/android_hardware_dolby)
 
 I keep upstream authorship and licenses with their projects. The ginkgo and SM6125 trees link to their upstream bases and build sources in their READMEs.
 
