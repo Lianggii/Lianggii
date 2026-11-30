@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">lianggii — Android ROMs and device trees</title>
+  <desc id="desc">A muted charcoal space scene with soft orbital lines, small stars, and pixel-like squares.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111319"/>
+      <stop offset="0.58" stop-color="#1b1e27"/>
+      <stop offset="1" stop-color="#292832"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="78%" cy="48%" r="54%">
+      <stop offset="0" stop-color="#68748b" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#68748b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="round"><rect width="1200" height="280" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="280" fill="url(#space)"/>
+    <rect width="1200" height="280" fill="url(#mist)"/>
+    <g fill="none" stroke="#8a93a8" stroke-opacity=".23">
+      <ellipse cx="923" cy="155" rx="365" ry="112" transform="rotate(-17 923 155)" stroke-width="1.2"/>
+      <ellipse cx="923" cy="155" rx="302" ry="91" transform="rotate(18 923 155)" stroke-width="1"/>
+      <circle cx="923" cy="155" r="174" stroke-width=".8"/>
+    </g>
+    <g fill="#9ba4b8" opacity=".45">
+      <rect x="1035" y="28" width="16" height="16" rx="1"/>
+      <rect x="1070" y="48" width="25" height="25" rx="1" opacity=".7"/>
+      <rect x="1110" y="30" width="13" height="13" rx="1" opacity=".55"/>
+      <rect x="1012" y="68" width="12" height="12" rx="1" opacity=".55"/>
+      <rect x="1120" y="219" width="19" height="19" rx="1" opacity=".65"/>
+      <rect x="1151" y="196" width="11" height="11" rx="1" opacity=".5"/>
+      <rect x="46" y="210" width="15" height="15" rx="1" opacity=".4"/>
+      <rect x="72" y="230" width="9" height="9" rx="1" opacity=".3"/>
+    </g>
+    <g fill="#ddd5d5" opacity=".78">
+      <path d="M970 75l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+      <path d="M1110 127l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity=".65"/>
+      <path d="M824 222l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity=".55"/>
+      <circle cx="1062" cy="183" r="2.4"/>
+      <circle cx="890" cy="53" r="2" opacity=".6"/>
+    </g>
+    <circle cx="674" cy="167" r="2" fill="#c8c3c5" opacity=".48"/>
+    <path d="M82 202H392" stroke="#d3cccd" stroke-opacity=".22"/>
+    <text x="82" y="126" fill="#eee7e4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="650" letter-spacing="1">lianggii</text>
+    <text x="85" y="165" fill="#b7b3bd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="2.2">ANDROID ROMS · DEVICE TREES · QUIET EXPERIMENTS</text>
+    <text x="85" y="231" fill="#a8a5ae" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">Building for the phones I use. Learning as I go.</text>
+  </g>
+</svg>
