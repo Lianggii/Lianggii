@@ -1,36 +1,48 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:6d28d9&height=190&section=header&text=Lianggii&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20ROMs%20%7C%20Linux%20%7C%20Open%20Source&descAlignY=60&descSize=18" alt="Lianggii — Android ROMs, Linux, Open Source" />
-
-  <p><b>Building Android, one device tree at a time.</b></p>
-
-  <img src="https://img.shields.io/badge/Android-ROM%20Development-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android ROM Development" />
-  <img src="https://img.shields.io/badge/Linux-Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora Linux" />
-  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-7C3AED?style=for-the-badge" alt="Learning and building" />
+  <img src="assets/space-header.svg" alt="lianggii — Android ROMs, device trees, and learning in public" width="100%" />
+  <p>
+    <b>Android ROMs · device trees · learning in public</b><br />
+    Building for the phones I use, and keeping notes on what I learn along the way.
+  </p>
 </div>
 
-## About
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-1b1e27?style=flat-square&logo=android&logoColor=c4c9d4" alt="Android" />
+  <img src="https://img.shields.io/badge/Fedora-1b1e27?style=flat-square&logo=fedora&logoColor=9eabc0" alt="Fedora" />
+  <img src="https://img.shields.io/badge/Git-1b1e27?style=flat-square&logo=git&logoColor=d9cfcd" alt="Git" />
+</p>
 
-Hi, I'm **Lianggii**. I'm learning Android ROM development and working toward maintaining software for my own device.
+## On the bench
 
-## Current Focus
+I'm **lianggii**. I'm learning Android ROM development by building and testing on my own devices.
 
-- **Mist OS 5.2 / Android 17** bring-up for the **Redmi Note 8 (`ginkgo`)** — unofficial and in progress.
+- **MistOS 5.2 · Android 17 · Redmi Note 8 (`ginkgo`)** — unofficial device bring-up.
+- **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** — another device I use and test on.
+- Currently working through camera/video behavior, flashlight integration, device configuration, and audio.
 
-## Interests
+## Ginkgo source work
 
-`Android` · `Linux` · `Custom ROMs` · `Device Trees` · `Linux Kernel` · `Open Source`
+| Repository | What lives there |
+| --- | --- |
+| [device_xiaomi_ginkgo](https://github.com/lianggii/android_device_xiaomi_ginkgo/tree/mistos-17.0) | MistOS device configuration, hardware properties, and local manifest |
+| [device_xiaomi_sm6125-common](https://github.com/lianggii/android_device_xiaomi_sm6125-common/tree/mistos-17.0) | Shared SM6125 configuration and Lunaris Dolby audio integration |
+| [packages_apps_Settings_new](https://github.com/lianggii/packages_apps_Settings_new/tree/mistos-17.0-ginkgo-avatar) | Chibi maintainer avatar for About Phone |
 
-## GitHub Activity
+The ginkgo build is **unofficial**. I only describe a feature as working after I have checked it on-device.
+
+## Built on other people's work
+
+MistOS · LineageOS · TheMuppets · [Lunaris Dolby integration by skenakun](https://github.com/skenakun/android_hardware_dolby)
+
+I keep upstream authorship and licenses with their projects. The ginkgo and SM6125 trees link to their upstream bases and build sources in their READMEs.
+
+## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lianggii&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Lianggii's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lianggii&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lianggii&show_icons=true&hide_title=true&hide_border=true&bg_color=14151a&text_color=bdb8bb&icon_color=a4afc2&title_color=e3d8d4" alt="lianggii's GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lianggii&layout=compact&hide_border=true&bg_color=14151a&text_color=bdb8bb&title_color=e3d8d4" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Lianggii&theme=tokyonight&hide_border=true" alt="Lianggii's GitHub streak" />
-</div>
-
-<div align="center">
-  <sub>Unofficial device work is experimental. Builds will be shared after testing.</sub>
+  <sub>Notes, experiments, and small steps forward. · <a href="https://t.me/lianggii">Telegram</a></sub>
 </div>
