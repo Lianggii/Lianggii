@@ -30,7 +30,6 @@ I'm **lianggii**. I'm learning Android ROM development by building and testing o
 | --- | --- |
 | [device_xiaomi_ginkgo](https://github.com/lianggii/android_device_xiaomi_ginkgo/tree/mistos-17.0) | MistOS device configuration, hardware properties, and local manifest |
 | [device_xiaomi_sm6125-common](https://github.com/lianggii/android_device_xiaomi_sm6125-common/tree/mistos-17.0) | Shared SM6125 configuration and Lunaris Dolby audio integration |
-| [packages_apps_Settings_new](https://github.com/lianggii/packages_apps_Settings_new/tree/mistos-17.0-ginkgo-avatar) | Chibi maintainer avatar for About Phone |
 
 The ginkgo build is **unofficial**. I only describe a feature as working after I have checked it on-device.
 
