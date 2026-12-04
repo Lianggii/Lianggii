@@ -1,8 +1,8 @@
 <div align="center">
   <img src="assets/space-header.svg" alt="lianggii — Android ROMs, device trees, and learning in public" width="100%" />
   <p>
-    <b>Android ROMs · device trees · learning in public</b><br />
-    Building for the phones I use, and keeping notes on what I learn along the way.
+    <b>From source to screen.</b><br />
+    After hours, in progress.
   </p>
 </div>
 
@@ -30,8 +30,13 @@ I'm **lianggii**. I'm learning Android ROM development by building and testing o
 | --- | --- |
 | [device_xiaomi_ginkgo](https://github.com/lianggii/android_device_xiaomi_ginkgo/tree/mistos-17.0) | MistOS device configuration, hardware properties, and local manifest |
 | [device_xiaomi_sm6125-common](https://github.com/lianggii/android_device_xiaomi_sm6125-common/tree/mistos-17.0) | Shared SM6125 configuration and Lunaris Dolby audio integration |
+| [packages_apps_Settings_new](https://github.com/lianggii/packages_apps_Settings_new/tree/mistos-17.0-ginkgo-avatar) | Chibi maintainer avatar for About Phone |
 
 The ginkgo build is **unofficial**. I only describe a feature as working after I have checked it on-device.
+
+## Support
+
+If you’d like to support build server time, storage, and testing, all builds remain free to download. [Support my work](https://lianggii.github.io/).
 
 ## Built on other people's work
 
