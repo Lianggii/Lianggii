@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/space-header.svg" alt="lianggii — Android ROMs, device trees, and learning in public" width="100%" />
+  <img src="assets/space-header.svg" alt="lianggii — from source to screen" width="100%" />
   <p>
     <b>From source to screen.</b><br />
     After hours, in progress.
@@ -34,9 +34,9 @@ I'm **lianggii**. I'm learning Android ROM development by building and testing o
 
 The ginkgo build is **unofficial**. I only describe a feature as working after I have checked it on-device.
 
-## Support
+## Support & donations
 
-If you’d like to support build server time, storage, and testing, all builds remain free to download. [Support my work](https://lianggii.github.io/).
+If my work has been useful, you can [leave a tip or support future builds](https://lianggii.github.io/). All builds remain free to download.
 
 ## Built on other people's work
 
