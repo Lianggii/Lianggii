@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/space-header.svg" alt="lianggii — from source to screen" width="100%" />
+  <img src="assets/space-header.svg" alt="lianggii - from source to screen" width="100%" />
   <p>
     <b>From source to screen.</b><br />
     After hours, in progress.
@@ -16,13 +16,13 @@
 
 I'm **lianggii**. I'm learning Android ROM development by building and testing on my own devices.
 
-- **MistOS 5.2 · Android 17 · Redmi Note 8 (`ginkgo`)** — unofficial device bring-up.
-- **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** — another device I use and test on.
+- **MistOS 5.2 · Android 17 · Redmi Note 8 (`ginkgo`)** - unofficial device bring-up.
+- **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** - another device I use and test on.
 - Currently working through camera/video behavior, flashlight integration, device configuration, and audio.
 
 ## Other things I'm making
 
-- **Flow** — a personal, offline-first productivity app for routines, tasks, time tracking, calendars, and daily reflection. It keeps data on-device, without accounts or cloud sync. The app is currently in early development for Fedora Linux; its planned name is **Softly Forward**. [Project repository](https://github.com/lianggii/flow)
+- **Flow** - a personal, offline-first productivity app for routines, tasks, time tracking, calendars, and daily reflection. It keeps data on-device, without accounts or cloud sync. The app is currently in early development for Fedora Linux; its planned name is **Softly Forward**. [Project repository](https://github.com/lianggii/flow)
 
 ## Ginkgo source work
 
