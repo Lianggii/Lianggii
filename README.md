@@ -34,6 +34,10 @@ I'm **lianggii**. I'm learning Android ROM development by building and testing o
 
 The ginkgo build is **unofficial**. I only describe a feature as working after I have checked it on-device.
 
+## ROM downloads
+
+Browse current ROM releases and device folders on [SourceForge](https://sourceforge.net/projects/lianggii-android-roms/files/).
+
 ## Support & donations
 
 If my work has been useful, you can [leave a tip or support future builds](https://lianggii.github.io/). All builds remain free to download.
