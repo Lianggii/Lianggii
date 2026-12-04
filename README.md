@@ -36,7 +36,7 @@ The ginkgo build is **unofficial**. I only describe a feature as working after I
 
 ## Support & donations
 
-If my work has been useful, you can [leave a tip or support future builds](https://lianggii.github.io/donate). All builds remain free to download.
+If my work has been useful, you can [leave a tip or support future builds](https://lianggii.github.io/). All builds remain free to download.
 
 ## Built on other people's work
 
