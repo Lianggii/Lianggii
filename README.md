@@ -51,8 +51,8 @@ I keep upstream authorship and licenses with their projects. The ginkgo and SM61
 ## GitHub activity
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lianggii&show_icons=true&hide_title=true&hide_border=true&bg_color=14151a&text_color=bdb8bb&icon_color=a4afc2&title_color=e3d8d4" alt="lianggii's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lianggii&layout=compact&hide_border=true&bg_color=14151a&text_color=bdb8bb&title_color=e3d8d4" alt="Most used languages" />
+  <img width="49%" src="assets/github-stats.svg" alt="lianggii's public GitHub repository stats" />
+  <img width="49%" src="assets/languages.svg" alt="Primary languages across public repositories, counted by repository" />
 </div>
 
 <div align="center">
