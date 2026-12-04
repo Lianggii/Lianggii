@@ -16,9 +16,9 @@
 
 I'm **lianggii**. I'm learning Android ROM development by building and testing on my own devices.
 
-- **MistOS 5.2 · Android 17 · Redmi Note 8 (`ginkgo`)** - unofficial device bring-up.
-- **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** - another device I use and test on.
-- Currently working through camera/video behavior, flashlight integration, device configuration, and audio.
+- **MistOS 5.2 and LightningOS 1.1 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds and device-tree work.
+- **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** - a second device I use and test on.
+- Recent work: Floppy kernel integration, XiaomiParts controls, camera behavior, and Lunaris Dolby.
 
 ## Other things I'm making
 
@@ -28,8 +28,9 @@ I'm **lianggii**. I'm learning Android ROM development by building and testing o
 
 | Repository | What lives there |
 | --- | --- |
-| [device_xiaomi_ginkgo](https://github.com/lianggii/android_device_xiaomi_ginkgo/tree/mistos-17.0) | MistOS device configuration, hardware properties, and local manifest |
-| [device_xiaomi_sm6125-common](https://github.com/lianggii/android_device_xiaomi-sm6125-common/tree/mistos-17.0) | Shared SM6125 configuration and Lunaris Dolby audio integration |
+| [android_device_xiaomi_ginkgo](https://github.com/lianggii/android_device_xiaomi_ginkgo/tree/lineage-24.0) | ginkgo/willow device configuration, XiaomiParts integration, and build manifest |
+| [android_device_xiaomi_sm6125-common](https://github.com/lianggii/android_device_xiaomi_sm6125-common/tree/lineage-24.0) | shared SM6125 configuration, Dolby audio, and Floppy kernel selection |
+| [Floppy kernel](https://github.com/FlopKernel-Series/flop_trinket-mi_kernel/tree/floppy-unity) | upstream kernel source used by the LightningOS builds |
 
 The ginkgo build is **unofficial**. I only describe a feature as working after I have checked it on-device.
 
