@@ -51,8 +51,8 @@ I keep upstream authorship and licenses with their projects. The ginkgo and SM61
 ## GitHub activity
 
 <div align="center">
-  <img width="49%" src="assets/github-stats.svg" alt="lianggii's public GitHub repository stats" />
-  <img width="49%" src="assets/languages.svg" alt="Primary languages across public repositories, counted by repository" />
+  <img width="49%" src="assets/github-stats.svg" alt="lianggii's public GitHub repository stats, including forks" />
+  <img width="49%" src="assets/languages.svg" alt="Most used languages across public repositories, including forks" />
 </div>
 
 <div align="center">

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" role="img" aria-labelledby="title desc">
-<title id="title">lianggii GitHub repository stats</title><desc id="desc">Public repository count, stars, and forks.</desc>
+<title id="title">lianggii GitHub repository stats</title><desc id="desc">Public repository count, stars, and forked repositories.</desc>
 <rect x="1" y="1" width="518" height="218" rx="18" fill="#14151a" stroke="#363541"/>
 <text x="26" y="38" fill="#e3d8d4" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">GitHub activity</text>
 <text x="26" y="61" fill="#8d8a94" font-family="Segoe UI,Arial,sans-serif" font-size="12">Public repositories on lianggii</text>
 <line x1="26" y1="77" x2="494" y2="77" stroke="#363541"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-<text x="26" y="119" fill="#a4afc2" font-size="29" font-weight="700">7</text><text x="26" y="145" fill="#bdb8bb" font-size="12">PUBLIC REPOS</text>
+<text x="26" y="119" fill="#a4afc2" font-size="29" font-weight="700">10</text><text x="26" y="145" fill="#bdb8bb" font-size="12">PUBLIC REPOS</text>
 <text x="200" y="119" fill="#a4afc2" font-size="29" font-weight="700">0</text><text x="200" y="145" fill="#bdb8bb" font-size="12">STARS</text>
-<text x="374" y="119" fill="#a4afc2" font-size="29" font-weight="700">0</text><text x="374" y="145" fill="#bdb8bb" font-size="12">FORKS</text>
+<text x="374" y="119" fill="#a4afc2" font-size="29" font-weight="700">6</text><text x="374" y="145" fill="#bdb8bb" font-size="12">FORKED REPOS</text>
 </g>
-<text x="26" y="190" fill="#8d8a94" font-family="Segoe UI,Arial,sans-serif" font-size="11">Based on public repositories owned by lianggii</text>
+<text x="26" y="190" fill="#8d8a94" font-family="Segoe UI,Arial,sans-serif" font-size="11">Includes public forks owned by lianggii</text>
 </svg>
